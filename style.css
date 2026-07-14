@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* Body */
+body{
+    font-family: Arial, sans-serif;
+    background: #292626;
+    color: black;
+}
+
+/* Header */
+header{
+    background: black;
+    color: goldenrod;
+    text-align: center;
+    padding: 25px;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li{
+    margin:15px;
+}
+
+nav ul li a{
+    color: goldenrod;
+    text-decoration: none;
+}
+
+nav ul li a:hover{
+    color: goldenrod;
+}
+
+
+.banner{
+    background: lightblue;
+    text-align: center;
+    padding: 40px;
+}
+
+.banner h2{
+    font-size: 30px;
+}
+
+.banner button{
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.banner button:hover{
+    background: yellow;
+    color: white;
+}
+
+
+.cursos{
+    display: flex;
+    justify-content: center;
+    margin: 30px;
+}
+
+.card{
+    background: white;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px gray;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+}
+
+.card:hover{
+    transform: scale(1.05);
+}
+
+form{
+    width: 300px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+input,
+textarea{
+    margin: 10px 0;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+form button{
+    padding: 10px;
+}
+
+form button:hover{
+    background: gray;
+    color: white;
+}
+
+footer{
+    background: gray;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 10px;
+}
